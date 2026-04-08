@@ -18,6 +18,9 @@ FAST_LIO/Log/*.bag
 **/.git/
 **/.gitmodules
 
+# Tooling
+.claude/
+
 # IDE / OS
 .vscode/
 .idea/
