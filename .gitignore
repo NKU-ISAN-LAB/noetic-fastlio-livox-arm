@@ -23,6 +23,5 @@ FAST_LIO/Log/*.bag
 
 # IDE / OS
 .vscode/
-.idea/
 .DS_Store
 *.swp
