@@ -1,0 +1,25 @@
+# Build artifacts
+build/
+devel/
+install/
+log/
+*.o
+*.so
+*.a
+
+# Runtime output
+FAST_LIO/PCD/*.pcd
+FAST_LIO/Log/*.csv
+FAST_LIO/Log/*.txt
+FAST_LIO/Log/*.bag
+**/*.bag
+
+# Nested git metadata from vendored sources (keep the code, drop the .git dirs)
+**/.git/
+**/.gitmodules
+
+# IDE / OS
+.vscode/
+.idea/
+.DS_Store
+*.swp
